@@ -97,7 +97,7 @@ const en: WebAccountMessages = {
     refused: 'Free answers are not available here. Sign in with TensorPass for 5 free answers a week on every site'
       + ' that uses it.',
     continueWith: 'Continue with TensorPass',
-    ownAi: 'Or use your own AI',
+    ownAi: 'Connect your own AI account',
   },
 };
 
@@ -146,7 +146,7 @@ const fr: WebAccountMessages = {
     refused: 'Les réponses gratuites ne sont pas disponibles ici. Connectez-vous avec TensorPass pour recevoir 5'
       + ' réponses gratuites par semaine sur tous les sites qui l\'utilisent.',
     continueWith: 'Continuer avec TensorPass',
-    ownAi: 'Ou utilisez votre propre IA',
+    ownAi: 'Connectez votre propre compte IA',
   },
 };
 
@@ -192,7 +192,7 @@ const he: WebAccountMessages = {
       + 'בשבוע בכל אתר שמשתמש בו.',
     refused: 'תשובות חינמיות אינן זמינות כאן. התחברו עם TensorPass כדי לקבל 5 תשובות חינמיות בשבוע בכל אתר שמשתמש בו.',
     continueWith: 'המשיכו עם TensorPass',
-    ownAi: 'או השתמשו בבינה המלאכותית שלכם',
+    ownAi: 'התחברו לחשבון הבינה המלאכותית שלכם',
   },
 };
 
@@ -239,7 +239,7 @@ const ar: WebAccountMessages = {
     refused: 'الإجابات المجانية غير متوفرة هنا. سجّل الدخول عبر TensorPass لتحصل على 5 إجابات مجانية'
       + ' أسبوعيًا على كل موقع يستخدمه.',
     continueWith: 'المتابعة باستخدام TensorPass',
-    ownAi: 'أو استخدم ذكاءك الاصطناعي الخاص',
+    ownAi: 'اتصل بحساب الذكاء الاصطناعي الخاص بك',
   },
 };
 
@@ -280,7 +280,7 @@ const zh: WebAccountMessages = {
     busy: '本网站今天的免费回答已暂停。使用 TensorPass 登录，即可在每个使用它的网站上每周获得 5 个免费回答。',
     refused: '这里无法使用免费回答。使用 TensorPass 登录，即可在每个使用它的网站上每周获得 5 个免费回答。',
     continueWith: '使用 TensorPass 继续',
-    ownAi: '或使用你自己的 AI',
+    ownAi: '连接你自己的 AI 账户',
   },
 };
 

@@ -74,11 +74,11 @@ test('before iOS 17 another browser hands the page to the app alone', () => {
   assert.deepEqual(step.links.map(({ label }) => label), ['Open in TensorPass']);
 });
 
-test('Chrome on Android gets Use TensorPass, a button that hands the page to the app, and no link', () => {
+test('Chrome on Android gets a TensorPass app button that hands the page to the app, and no link', () => {
   const step = walletStep({ kind: 'androidApp' }, en);
   assert.equal(step.title, 'Use your AI on this phone');
   assert.equal(step.text, 'This site answers through the TensorPass app on this phone, with your AI accounts.');
-  assert.equal(step.handOver, 'Use TensorPass');
+  assert.equal(step.handOver, 'Connect in the TensorPass app');
   assert.deepEqual(step.links, []);
   assert.equal(step.aside, undefined);
   for (const [locale, messages] of Object.entries(builtInMessages)) {
@@ -102,9 +102,9 @@ test('after Block on the browser\'s prompt, Android\'s step tells how to allow t
   }
 });
 
-test('before the browser asked, Android\'s step keeps Use TensorPass and says to tap Allow', () => {
+test('before the browser asked, Android\'s step keeps the TensorPass app button and says to tap Allow', () => {
   const step = walletStep({ kind: 'androidApp' }, en, 'prompt');
-  assert.equal(step.handOver, 'Use TensorPass');
+  assert.equal(step.handOver, 'Connect in the TensorPass app');
   assert.equal(step.aside,
     'When the browser asks to let this site access other apps and services on this device, tap Allow.');
   assert.equal(walletStep({ kind: 'androidApp' }, en, 'granted').aside, undefined);
